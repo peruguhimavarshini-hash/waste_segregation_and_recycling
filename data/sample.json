@@ -1,0 +1,444 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-03-20T10:30:00Z",
+  "metadata": {
+    "totalUsers": 5,
+    "totalPickups": 24,
+    "totalRewards": 8,
+    "totalIssues": 12,
+    "totalPointsAwarded": 2850
+  },
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@ecowaste.com",
+      "password": "admin123",
+      "phone": "+1 234 567 8900",
+      "address": "123 Admin Street, Eco City",
+      "role": "admin",
+      "points": 0,
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-01-01T00:00:00Z",
+      "lastLogin": "2024-03-20T08:30:00Z",
+      "preferences": {
+        "notifications": true,
+        "emailUpdates": true,
+        "language": "en",
+        "theme": "light"
+      }
+    },
+    {
+      "id": "2",
+      "name": "Sarah Johnson",
+      "email": "sarah@example.com",
+      "password": "user123",
+      "phone": "+1 987 654 3210",
+      "address": "456 Green Avenue, Eco City, 12345",
+      "role": "user",
+      "points": 1250,
+      "status": "active",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "lastLogin": "2024-03-19T15:45:00Z",
+      "preferences": {
+        "notifications": true,
+        "emailUpdates": true,
+        "language": "en",
+        "theme": "light"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Michael Chen",
+      "email": "michael@example.com",
+      "password": "user123",
+      "phone": "+1 555 123 4567",
+      "address": "789 Recycling Road, Eco City, 12345",
+      "role": "user",
+      "points": 540,
+      "status": "active",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "createdAt": "2024-02-01T14:20:00Z",
+      "lastLogin": "2024-03-18T09:15:00Z",
+      "preferences": {
+        "notifications": true,
+        "emailUpdates": false,
+        "language": "en",
+        "theme": "light"
+      }
+    },
+    {
+      "id": "4",
+      "name": "Priya Sharma",
+      "email": "priya@example.com",
+      "password": "user123",
+      "phone": "+1 444 555 6666",
+      "address": "101 Zero Waste Lane, Eco City, 12345",
+      "role": "user",
+      "points": 890,
+      "status": "active",
+      "avatar": "https://randomuser.me/api/portraits/women/45.jpg",
+      "createdAt": "2024-01-20T11:00:00Z",
+      "lastLogin": "2024-03-19T16:30:00Z",
+      "preferences": {
+        "notifications": true,
+        "emailUpdates": true,
+        "language": "en",
+        "theme": "dark"
+      }
+    },
+    {
+      "id": "5",
+      "name": "David Wilson",
+      "email": "david@example.com",
+      "password": "user123",
+      "phone": "+1 333 222 1111",
+      "address": "202 Sustainable Street, Eco City, 12345",
+      "role": "user",
+      "points": 320,
+      "status": "blocked",
+      "avatar": null,
+      "createdAt": "2024-02-10T09:45:00Z",
+      "lastLogin": "2024-03-10T11:20:00Z",
+      "preferences": {
+        "notifications": false,
+        "emailUpdates": false,
+        "language": "en",
+        "theme": "light"
+      }
+    }
+  ],
+  "pickups": [
+    {
+      "id": "P001",
+      "userId": "2",
+      "userName": "Sarah Johnson",
+      "wasteType": "Wet Waste",
+      "wasteTypeCode": "wet",
+      "quantity": 5,
+      "address": "456 Green Avenue, Eco City",
+      "date": "2024-03-18",
+      "timeSlot": "morning",
+      "instructions": "Leave at back door",
+      "status": "completed",
+      "points": 50,
+      "assignedTo": "Driver #101",
+      "completedAt": "2024-03-18T11:30:00Z",
+      "createdAt": "2024-03-15T10:00:00Z"
+    },
+    {
+      "id": "P002",
+      "userId": "2",
+      "userName": "Sarah Johnson",
+      "wasteType": "Dry Waste",
+      "wasteTypeCode": "dry",
+      "quantity": 3,
+      "address": "456 Green Avenue, Eco City",
+      "date": "2024-03-15",
+      "timeSlot": "afternoon",
+      "instructions": "",
+      "status": "completed",
+      "points": 30,
+      "assignedTo": "Driver #102",
+      "completedAt": "2024-03-15T14:15:00Z",
+      "createdAt": "2024-03-12T09:30:00Z"
+    },
+    {
+      "id": "P003",
+      "userId": "2",
+      "userName": "Sarah Johnson",
+      "wasteType": "E-Waste",
+      "wasteTypeCode": "ewaste",
+      "quantity": 2,
+      "address": "456 Green Avenue, Eco City",
+      "date": "2024-03-12",
+      "timeSlot": "morning",
+      "instructions": "Handle with care",
+      "status": "completed",
+      "points": 30,
+      "assignedTo": "Driver #103",
+      "completedAt": "2024-03-12T10:45:00Z",
+      "createdAt": "2024-03-10T14:20:00Z"
+    },
+    {
+      "id": "P004",
+      "userId": "3",
+      "userName": "Michael Chen",
+      "wasteType": "Dry Waste",
+      "wasteTypeCode": "dry",
+      "quantity": 8,
+      "address": "789 Recycling Road, Eco City",
+      "date": "2024-03-20",
+      "timeSlot": "evening",
+      "instructions": "Ring doorbell",
+      "status": "pending",
+      "points": 80,
+      "assignedTo": null,
+      "completedAt": null,
+      "createdAt": "2024-03-18T16:00:00Z"
+    },
+    {
+      "id": "P005",
+      "userId": "3",
+      "userName": "Michael Chen",
+      "wasteType": "Hazardous Waste",
+      "wasteTypeCode": "hazardous",
+      "quantity": 1,
+      "address": "789 Recycling Road, Eco City",
+      "date": "2024-03-10",
+      "timeSlot": "morning",
+      "instructions": "Special handling required",
+      "status": "completed",
+      "points": 20,
+      "assignedTo": "Driver #104",
+      "completedAt": "2024-03-10T09:30:00Z",
+      "createdAt": "2024-03-08T11:00:00Z"
+    },
+    {
+      "id": "P006",
+      "userId": "4",
+      "userName": "Priya Sharma",
+      "wasteType": "Mixed Waste",
+      "wasteTypeCode": "mixed",
+      "quantity": 4,
+      "address": "101 Zero Waste Lane, Eco City",
+      "date": "2024-03-19",
+      "timeSlot": "afternoon",
+      "instructions": "",
+      "status": "assigned",
+      "points": 32,
+      "assignedTo": "Driver #105",
+      "completedAt": null,
+      "createdAt": "2024-03-17T13:15:00Z"
+    },
+    {
+      "id": "P007",
+      "userId": "4",
+      "userName": "Priya Sharma",
+      "wasteType": "Wet Waste",
+      "wasteTypeCode": "wet",
+      "quantity": 6,
+      "address": "101 Zero Waste Lane, Eco City",
+      "date": "2024-03-14",
+      "timeSlot": "morning",
+      "instructions": "Compostable waste",
+      "status": "completed",
+      "points": 60,
+      "assignedTo": "Driver #101",
+      "completedAt": "2024-03-14T10:00:00Z",
+      "createdAt": "2024-03-12T08:45:00Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "R001",
+      "name": "Eco-Friendly Pen",
+      "description": "A pen made from recycled materials",
+      "points": 100,
+      "quantity": 45,
+      "icon": "🎁",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/2972/2972633.png",
+      "available": true,
+      "category": "Stationery",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "R002",
+      "name": "Reusable Shopping Bag",
+      "description": "Eco-friendly jute shopping bag",
+      "points": 250,
+      "quantity": 28,
+      "icon": "🛍️",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/4101/4101907.png",
+      "available": true,
+      "category": "Lifestyle",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "R003",
+      "name": "Plant a Tree",
+      "description": "We'll plant a tree in your name",
+      "points": 500,
+      "quantity": 95,
+      "icon": "🌱",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/2324/2324465.png",
+      "available": true,
+      "category": "Environmental",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "R004",
+      "name": "₹500 Gift Voucher",
+      "description": "Shopping voucher for partner stores",
+      "points": 1000,
+      "quantity": 8,
+      "icon": "🎫",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/3132/3132699.png",
+      "available": true,
+      "category": "Voucher",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "R005",
+      "name": "Stainless Steel Water Bottle",
+      "description": "Eco-friendly reusable water bottle",
+      "points": 750,
+      "quantity": 15,
+      "icon": "💧",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/4246/4246966.png",
+      "available": true,
+      "category": "Lifestyle",
+      "createdAt": "2024-02-01T00:00:00Z"
+    },
+    {
+      "id": "R006",
+      "name": "Compost Bin",
+      "description": "Home composting kit",
+      "points": 1500,
+      "quantity": 5,
+      "icon": "🗑️",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/2948/2948036.png",
+      "available": true,
+      "category": "Home",
+      "createdAt": "2024-02-01T00:00:00Z"
+    },
+    {
+      "id": "R007",
+      "name": "Solar Powered Calculator",
+      "description": "Eco-friendly calculator",
+      "points": 300,
+      "quantity": 20,
+      "icon": "🧮",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/4086/4086829.png",
+      "available": true,
+      "category": "Electronics",
+      "createdAt": "2024-03-01T00:00:00Z"
+    },
+    {
+      "id": "R008",
+      "name": "Bamboo Toothbrush Set",
+      "description": "Set of 4 biodegradable toothbrushes",
+      "points": 200,
+      "quantity": 30,
+      "icon": "🪥",
+      "imageUrl": "https://cdn-icons-png.flaticon.com/512/2965/2965303.png",
+      "available": true,
+      "category": "Personal Care",
+      "createdAt": "2024-03-01T00:00:00Z"
+    }
+  ],
+  "issues": [
+    {
+      "id": "I001",
+      "userId": "2",
+      "userName": "Sarah Johnson",
+      "type": "Missed Pickup",
+      "typeCode": "missed",
+      "description": "My scheduled pickup for March 15 was not completed. Waste was left at the doorstep.",
+      "pickupId": "P002",
+      "status": "resolved",
+      "resolution": "Rescheduled pickup for next day",
+      "createdAt": "2024-03-16T09:00:00Z",
+      "resolvedAt": "2024-03-17T14:30:00Z"
+    },
+    {
+      "id": "I002",
+      "userId": "3",
+      "userName": "Michael Chen",
+      "type": "Wrong Collection",
+      "typeCode": "wrong",
+      "description": "Collectors took recyclable waste along with general waste instead of separating.",
+      "pickupId": "P005",
+      "status": "in-progress",
+      "resolution": null,
+      "createdAt": "2024-03-11T10:30:00Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "I003",
+      "userId": "4",
+      "userName": "Priya Sharma",
+      "type": "Damaged Bin",
+      "typeCode": "damage",
+      "description": "My green waste bin has a cracked lid and broken wheels. Need replacement.",
+      "pickupId": null,
+      "status": "open",
+      "resolution": null,
+      "createdAt": "2024-03-05T13:15:00Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "I004",
+      "userId": "2",
+      "userName": "Sarah Johnson",
+      "type": "Staff Behavior",
+      "typeCode": "staff",
+      "description": "Staff was rude and didn't follow proper waste handling procedures.",
+      "pickupId": "P001",
+      "status": "in-progress",
+      "resolution": null,
+      "createdAt": "2024-03-18T15:45:00Z",
+      "resolvedAt": null
+    }
+  ],
+  "userRewards": [
+    {
+      "id": "UR001",
+      "userId": "2",
+      "rewardId": "R001",
+      "rewardName": "Eco-Friendly Pen",
+      "points": 100,
+      "status": "redeemed",
+      "redeemedAt": "2024-03-10T14:20:00Z"
+    },
+    {
+      "id": "UR002",
+      "userId": "2",
+      "rewardId": "R002",
+      "rewardName": "Reusable Shopping Bag",
+      "points": 250,
+      "status": "redeemed",
+      "redeemedAt": "2024-03-15T11:00:00Z"
+    },
+    {
+      "id": "UR003",
+      "userId": "4",
+      "rewardId": "R001",
+      "rewardName": "Eco-Friendly Pen",
+      "points": 100,
+      "status": "redeemed",
+      "redeemedAt": "2024-03-12T09:30:00Z"
+    }
+  ],
+  "settings": {
+    "pointsPerKg": {
+      "wet": 10,
+      "dry": 10,
+      "ewaste": 15,
+      "hazardous": 20,
+      "mixed": 8
+    },
+    "pickupTimeSlots": [
+      { "id": "morning", "label": "Morning", "time": "9AM - 12PM" },
+      { "id": "afternoon", "label": "Afternoon", "time": "12PM - 3PM" },
+      { "id": "evening", "label": "Evening", "time": "3PM - 6PM" }
+    ],
+    "wasteTypes": [
+      { "id": "wet", "name": "Wet Waste", "binColor": "green", "icon": "🍽️" },
+      { "id": "dry", "name": "Dry Waste", "binColor": "blue", "icon": "📦" },
+      { "id": "ewaste", "name": "E-Waste", "binColor": "orange", "icon": "💻" },
+      { "id": "hazardous", "name": "Hazardous Waste", "binColor": "red", "icon": "⚠️" },
+      { "id": "mixed", "name": "Mixed Waste", "binColor": "gray", "icon": "🗑️" }
+    ]
+  },
+  "statistics": {
+    "totalCO2Saved": 1250,
+    "totalTreesEquivalent": 62,
+    "totalWasteRecycled": 1875,
+    "activeUsersCount": 4,
+    "completionRate": 85.7,
+    "averageRating": 4.6
+  }
+}
